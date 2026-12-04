@@ -15,15 +15,19 @@ calculateButton.addEventListener("click", function () {
         let money;
         if (sodien <= 50) {
             money = sodien * bac_1;
+            resultElement.textContent = "Tiền điện: " + money + " đ" + " bậc 1";
         } else if (sodien <= 100) {
             money = 50 * bac_1 + (sodien - 50) * bac_2;
+            resultElement.textContent = "Tiền điện: " + money + " đ" + " bậc 2";
         } else if (sodien <= 200) {
             money = 50 * bac_1 + 50 * bac_2 + (sodien - 100) * bac_3;
+            resultElement.textContent = "Tiền điện: " + money + " đ" + " bậc 3";
         } else if (sodien <= 300) {
             money = 50 * bac_1 + 50 * bac_2 + 100 * bac_3 + (sodien - 200) * bac_4;
+            resultElement.textContent = "Tiền điện: " + money + " đ" + " bậc 4";
         } else {
             money = 50 * bac_1 + 50 * bac_2 + 100 * bac_3 + 100 * bac_4 + (sodien - 300) * bac_5;
+            resultElement.textContent = "Tiền điện: " + money + " đ" + " bậc 5";
         }
-        resultElement.textContent = "Tiền điện: " + money + " đ";
     }
 });
